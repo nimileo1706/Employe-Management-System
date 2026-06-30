@@ -1,0 +1,35 @@
+body{
+    background-color:#f8f9fa;
+    font-family:Arial, sans-serif;
+}
+
+.card{
+    border-radius:12px;
+}
+
+.card-header{
+    font-weight:bold;
+    font-size:20px;
+}
+
+button{
+    font-weight:bold;
+}
+
+table{
+    text-align:center;
+}
+
+th, td{
+    vertical-align:middle;
+}
+
+#message{
+    text-align:center;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.container{
+    max-width:900px;
+}
